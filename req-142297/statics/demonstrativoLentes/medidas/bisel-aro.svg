@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 76 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <!-- corte da lente entrando na canaleta do aro: aro e corpo da lente -->
+  <path d="M44 2 H68 Q70 2 70 4 V28 Q70 30 68 30 H44 V22 L50 16 L44 10 Z"/>
+  <path d="M2 9 H40 M2 23 H40"/>
+</svg>
